@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 12c7e5fc286321e4a800583207b545fe
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - obstacle: {fileID: 8674458334780061148, guid: 75d2bf83efb018048a7a17eeaf64ab58, type: 3}
+  - surface: {fileID: 4479474187648422544, guid: 35d2eeb5befd3324a9b4fa0e5c88c3ae, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
